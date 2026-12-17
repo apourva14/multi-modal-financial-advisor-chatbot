@@ -2,6 +2,14 @@
 
 A web-based financial advisor chatbot that provides personalized financial product recommendations and advice through an interactive chat interface. The chatbot offers guidance on investments, retirement planning, loans, and saving strategies.
 
+## Demo Videos
+
+| Full Demo | Onboarding Through the Chatbot |
+| :---: | :---: |
+| [![Video Demo for Multi-Modal Financial Advisor Chatbot](https://img.youtube.com/vi/d_cFyfek7WA/hqdefault.jpg)](https://youtu.be/d_cFyfek7WA) | [![Onboarding Process through Chatbot](https://img.youtube.com/vi/0bgSa0M4i68/hqdefault.jpg)](https://youtu.be/0bgSa0M4i68) |
+
+*Click a thumbnail to watch the video on YouTube.*
+
 ## Features
 
 1. **User Authentication**:
